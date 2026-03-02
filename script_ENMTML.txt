@@ -1,0 +1,17 @@
+library(devtools) library(ENMTML)
+#Ecological_Modelling
+ ENMTML (occ_file= "File.txt",
+pred_dir= "./pred_dir", result_dir= "./Result", proj_dir= "./proj_dir", sp="sp",
+x="x",
+y="y",
+thin_occ = NULL,
+colin_var= c(method="VIF"), imp_var = T,
+eval_occ = NULL,
+pres_abs_ratio = 1,
+pseudoabs_method=c(method='GEO_ENV_CONST', width='50'), part=c(method='BLOCK'),
+save_part=FALSE,
+
+save_final=TRUE,
+algorithm = c("MXS", "RDF", "SVM"), cores=1,
+thr=c(type='JACCARD'), msdm=NULL,
+ensemble=c(method= c("SUP", "PCA_SUP"), metric='Jaccard'), extrapolation=T )
